@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123d2b">
+<meta name="description" content="Ross Variety: moda, belleza y accesorios. Todos nuestros productos son por encargo.">
+<title>Ross Variety | Productos por encargo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#174c35;--green2:#246a4b;--ink:#1e2923;--muted:#718078;--cream:#f7f6f1;--line:#e8e9e3;--white:#fff;--pink:#f5e9e5;--shadow:0 12px 38px rgba(22,50,35,.08)}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font-family:"DM Sans",Arial,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.announcement{background:var(--green);color:#fff;text-align:center;padding:10px 14px;font-size:11px;font-weight:800;letter-spacing:1.35px}.header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.header-inner{max-width:1200px;margin:auto;padding:16px 22px;display:flex;align-items:center;gap:22px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--green);min-width:205px}.brand-mark{width:42px;height:42px;border-radius:14px;background:var(--green);color:#fff;display:grid;place-items:center;font-family:"Playfair Display",serif;font-size:26px;font-weight:800}.brand-name{display:block;font-weight:800;font-size:16px;letter-spacing:1.5px}.brand-sub{display:block;color:#89948c;font-size:10px;letter-spacing:.7px;margin-top:2px}.search{flex:1;display:flex;gap:8px;max-width:520px}.search input{min-width:0;flex:1;border:1px solid var(--line);border-radius:999px;padding:12px 17px;outline:none;background:#fafbf9}.search input:focus{border-color:#8cae98}.search button,.cart-button,.primary{border:0;border-radius:999px;background:var(--green);color:#fff;font-weight:700;padding:12px 18px}.cart-button{white-space:nowrap}.count{display:inline-grid;place-items:center;background:#fff;color:var(--green);border-radius:50%;min-width:21px;height:21px;font-size:11px;margin-left:5px}.hero{max-width:1200px;margin:26px auto 0;padding:0 22px}.hero-box{min-height:310px;border-radius:28px;background:linear-gradient(115deg,#e8eee6,#f6eee9 58%,#f2e7df);display:flex;align-items:center;overflow:hidden;position:relative;padding:48px 6%;}.hero-copy{max-width:640px;position:relative;z-index:1}.eyebrow{color:var(--green2);font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.hero h1{font-family:"Playfair Display",Georgia,serif;font-size:clamp(34px,5vw,58px);line-height:1.05;margin:14px 0;color:#20372a}.hero p{max-width:540px;color:#68766d;line-height:1.7;font-size:14px}.hero .order-tag{display:inline-block;margin-top:12px;border:1px solid #c7d2c6;border-radius:999px;padding:10px 14px;color:var(--green);font-size:11px;font-weight:800;letter-spacing:.8px}.hero-art{position:absolute;right:8%;font-size:clamp(130px,23vw,250px);color:rgba(47,105,69,.12);transform:rotate(-12deg)}.trust{max-width:1200px;margin:18px auto 0;padding:0 22px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.trust-card{display:flex;gap:12px;align-items:center;border:1px solid var(--line);border-radius:16px;padding:15px;background:#fff}.trust-icon{width:38px;height:38px;display:grid;place-items:center;background:#f1f5ef;border-radius:12px;font-size:18px}.trust-card strong{display:block;font-size:12px}.trust-card small{display:block;color:var(--muted);font-size:10px;margin-top:4px}.main{max-width:1200px;margin:54px auto 0;padding:0 22px 60px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:18px}.section-head h2{font-family:"Playfair Display",Georgia,serif;font-size:30px;margin:0 0 5px}.section-head p{color:var(--muted);font-size:12px;margin:0}.categories{display:flex;gap:9px;flex-wrap:wrap;margin:20px 0 40px}.chip{border:1px solid var(--line);background:#fff;color:#45534a;padding:10px 15px;border-radius:999px;font-size:12px;font-weight:700}.chip.active,.chip:hover{background:var(--green);border-color:var(--green);color:#fff}.toolbar{display:flex;justify-content:space-between;align-items:center;margin:18px 0;color:var(--muted);font-size:12px}.toolbar select{padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:#fff;color:#4b5c51}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.product{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff;transition:transform .2s,box-shadow .2s}.product:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.photo{aspect-ratio:1/1;background:#f3f3ef;position:relative;display:grid;place-items:center;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover}.photo .placeholder{font-size:55px;opacity:.55}.badge{position:absolute;left:12px;top:12px;background:rgba(255,255,255,.92);color:var(--green);border-radius:999px;padding:7px 10px;font-size:9px;font-weight:800;letter-spacing:.8px}.product-info{padding:14px}.category{font-size:10px;color:#8a958e;text-transform:uppercase;letter-spacing:1px;font-weight:800}.product h3{margin:7px 0 6px;font-size:14px}.desc{font-size:11px;line-height:1.5;color:var(--muted);min-height:32px}.product-bottom{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:12px}.price{font-weight:800;color:var(--green);font-size:16px}.add{border:0;border-radius:999px;padding:9px 12px;background:#edf3ed;color:var(--green);font-size:11px;font-weight:800}.add:hover{background:var(--green);color:white}.empty{border:1px dashed #d8ded7;border-radius:18px;padding:45px;text-align:center;color:var(--muted);grid-column:1/-1}.info{margin-top:44px;background:#f4f6f1;border-radius:20px;padding:24px;line-height:1.7;font-size:12px;color:#59665d}.info strong{color:#234b34}.footer{background:#183f2d;color:#fff;text-align:center;padding:30px 20px;font-size:11px}.footer strong{display:block;font-size:17px;letter-spacing:2px;margin-bottom:8px}.modal-wrap{position:fixed;inset:0;background:rgba(16,29,21,.48);z-index:30;display:grid;place-items:center;padding:12px}.modal-wrap[hidden]{display:none}.modal{background:#fff;width:min(620px,100%);max-height:92vh;overflow:auto;border-radius:22px;padding:22px;box-shadow:0 20px 70px rgba(0,0,0,.22)}.modal-head{display:flex;justify-content:space-between;gap:15px;align-items:start}.modal-head h2{font-family:"Playfair Display",serif;margin:0;font-size:25px}.modal-head p{font-size:11px;color:var(--muted);margin:5px 0 16px}.close{border:0;background:#f2f3ef;border-radius:50%;height:34px;width:34px;font-size:22px}.cart-line{display:grid;grid-template-columns:65px 1fr auto;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:12px 0}.cart-line img,.cart-placeholder{width:65px;height:65px;object-fit:cover;border-radius:12px;background:#f4f5f1;display:grid;place-items:center}.cart-line strong{font-size:12px}.cart-line small{display:block;color:var(--muted);font-size:10px;margin-top:4px}.qty{display:flex;align-items:center;gap:8px}.qty button{border:1px solid var(--line);background:white;width:26px;height:26px;border-radius:8px}.remove{border:0;background:none;color:#a54e45;font-size:10px;margin-top:5px}.totals{background:#f4f6f1;border-radius:14px;padding:14px;margin:16px 0}.total-row{display:flex;justify-content:space-between;font-size:12px;margin:6px 0}.total-row.big{font-size:16px;font-weight:800;color:var(--green);padding-top:6px;border-top:1px solid #dfe5dd}.total-row.deposit{color:var(--green);font-weight:700}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:11px;font-weight:700}.field input,.field select,.field textarea{border:1px solid var(--line);border-radius:10px;padding:11px;font-size:12px;outline:none;width:100%;background:#fff}.field input:focus,.field textarea:focus,.field select:focus{border-color:#8aa991}.field textarea{min-height:65px;resize:vertical}.submit{width:100%;border:0;border-radius:999px;padding:14px;background:var(--green);color:white;font-weight:800;margin-top:14px}.help{font-size:10px;line-height:1.5;color:var(--muted);margin-top:10px}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);z-index:60;background:#1e3024;color:#fff;border-radius:999px;padding:12px 18px;font-size:12px;box-shadow:var(--shadow);display:none;max-width:90vw}.toast.show{display:block}.loading{text-align:center;padding:50px;color:var(--muted)}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.header-inner{gap:12px}.brand{min-width:170px}}
+@media(max-width:650px){.announcement{font-size:9px;padding:9px 8px}.header-inner{padding:12px 14px;display:grid;grid-template-columns:1fr auto;gap:10px}.brand{min-width:0}.brand-mark{width:38px;height:38px}.brand-name{font-size:14px}.brand-sub{font-size:9px}.search{grid-row:2;grid-column:1/-1;max-width:none}.search input{padding:11px 14px}.search button{padding:10px 13px}.cart-button{font-size:11px;padding:10px 12px}.hero{padding:0 12px;margin-top:14px}.hero-box{padding:29px 22px;min-height:290px;border-radius:20px}.hero h1{font-size:39px;max-width:450px}.hero p{font-size:12px;max-width:320px}.hero-art{right:-10%;font-size:180px}.trust{padding:0 12px;grid-template-columns:1fr;gap:8px}.trust-card{padding:10px 12px}.trust-icon{width:33px;height:33px}.main{padding:0 12px 45px;margin-top:38px}.section-head h2{font-size:25px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.product-info{padding:10px}.product h3{font-size:12px}.desc{font-size:10px}.price{font-size:14px}.add{padding:8px 10px;font-size:10px}.photo .placeholder{font-size:42px}.categories{gap:7px;margin:16px 0 32px}.chip{padding:9px 12px;font-size:10px}.toolbar{font-size:10px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.modal{padding:17px}.cart-line{grid-template-columns:52px 1fr auto;gap:8px}.cart-line img,.cart-placeholder{width:52px;height:52px}.qty{gap:5px}.qty button{width:23px;height:23px}}
+</style>
+</head>
+<body>
+<div class="announcement">✦ SOLO PRODUCTOS POR ENCARGO · ANTICIPO DEL 50% ✦</div>
+<header class="header">
+  <div class="header-inner">
+    <a class="brand" href="#">
+      <span class="brand-mark">R</span>
+      <span><span class="brand-name">ROSS VARIETY</span><span class="brand-sub">MODA · BELLEZA · ESTILO</span></span>
+    </a>
+    <form class="search" id="searchForm">
+      <input id="searchInput" type="search" placeholder="Buscar productos..." aria-label="Buscar productos">
+      <button type="submit">Buscar</button>
+    </form>
+    <button class="cart-button" id="openCart">Mi pedido <span class="count" id="cartCount">0</span></button>
+  </div>
+</header>
+<section class="hero">
+  <div class="hero-box">
+    <div class="hero-copy">
+      <div class="eyebrow">Descubre tu próximo favorito</div>
+      <h1>Tu estilo,<br>tu forma de elegir.</h1>
+      <p>Explora moda, calzado, maquillaje, cuidado personal y mucho más. Tú eliges y nosotros coordinamos tu pedido.</p>
+      <span class="order-tag">PRODUCTOS POR ENCARGO · ANTICIPO DEL 50%</span>
+    </div>
+    <div class="hero-art" aria-hidden="true">✿</div>
+  </div>
+</section>
+<section class="trust">
+  <div class="trust-card"><span class="trust-icon">📦</span><div><strong>Productos por encargo</strong><small>Solicita los artículos que te gustan</small></div></div>
+  <div class="trust-card"><span class="trust-icon">💳</span><div><strong>Anticipo del 50%</strong><small>Coordinamos transferencia o efectivo</small></div></div>
+  <div class="trust-card"><span class="trust-icon">💬</span><div><strong>Atención por WhatsApp</strong><small>Confirmamos contigo los detalles</small></div></div>
+</section>
+<main class="main">
+  <section>
+    <div class="section-head"><div><h2>Explora por categoría</h2><p>Encuentra lo que estás buscando.</p></div></div>
+    <div class="categories" id="categories"><button class="chip active" data-category="all">Todo</button></div>
+  </section>
+  <section id="catalog">
+    <div class="section-head"><div><h2 id="catalogTitle">Nuestros productos</h2><p id="catalogSubtitle">Todos nuestros artículos son por encargo.</p></div></div>
+    <div class="toolbar"><span id="resultCount">Cargando productos...</span><select id="sort"><option value="new">Más recientes</option><option value="low">Precio menor</option><option value="high">Precio mayor</option><option value="name">Nombre A-Z</option></select></div>
+    <div class="grid" id="products"><div class="loading">Cargando catálogo...</div></div>
+  </section>
+  <section class="info"><strong>Información importante sobre tus pedidos</strong><br>Ross Variety trabaja únicamente productos por encargo. Al enviar una solicitud, confirmaremos disponibilidad, precio final y tiempo estimado. Para confirmar el pedido se requiere un anticipo del 50%. El pago se coordina por transferencia o efectivo. No se realiza ningún cobro directamente en esta página.</section>
+</main>
+<footer class="footer"><strong>ROSS VARIETY</strong>Moda · belleza · estilo<br><br>© <span id="year"></span> Ross Variety. Todos los derechos reservados.</footer>
+<div class="modal-wrap" id="cartModal" hidden>
+  <section class="modal" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+    <div class="modal-head"><div><h2 id="cartTitle">Tu pedido</h2><p>Revisa los artículos y completa tus datos.</p></div><button class="close" id="closeCart" aria-label="Cerrar">×</button></div>
+    <div id="cartContents"></div>
+  </section>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script type="module">
+import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
+const SUPABASE_URL = "https://kujknqkimkhcoyyeuqcb.supabase.co";
+const SUPABASE_KEY = "sb_publishable_VOdezucE6Wb90WaYngbtvA_rhl7aYtC";
+const WHATSAPP = "50498504226";
+const db = createClient(SUPABASE_URL, SUPABASE_KEY);
+const $ = (s) => document.querySelector(s);
+let categories = [];
+let products = [];
+let cart = [];
+let activeCategory = "all";
+let search = "";
+let toastTimer;
+
+function esc(value) {
+  return String(value == null ? "" : value).replace(/[&<>"']/g, function(ch) {
+    return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch];
+  });
+}
+function money(value) {
+  return new Intl.NumberFormat("es-HN", {style:"currency", currency:"HNL", maximumFractionDigits:2}).format(Number(value || 0));
+}
+function notify(message) {
+  const el = $("#toast");
+  el.textContent = message;
+  el.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){el.classList.remove("show");}, 3000);
+}
+function imageUrl(value) {
+  try { const u = new URL(value); return (u.protocol === "https:" || u.protocol === "http:") ? u.href : ""; }
+  catch (_) { return ""; }
+}
+function renderCategories() {
+  const all = [{slug:"all",name:"Todo",icon:"✦"}].concat(categories);
+  $("#categories").innerHTML = all.map(function(c) {
+    return '<button class="chip ' + (activeCategory === c.slug ? "active" : "") + '" data-category="' + esc(c.slug) + '">' + esc(c.icon || "") + " " + esc(c.name) + "</button>";
+  }).join("");
+}
+function filteredProducts() {
+  let list = products.slice();
+  if (activeCategory !== "all") list = list.filter(function(p){return p.category === activeCategory;});
+  if (search) list = list.filter(function(p){return (p.name + " " + (p.description || "") + " " + (categories.find(function(c){return c.slug === p.category;})?.name || "")).toLowerCase().includes(search);});
+  const sort = $("#sort").value;
+  if (sort === "low") list.sort(function(a,b){return Number(a.price)-Number(b.price);});
+  if (sort === "high") list.sort(function(a,b){return Number(b.price)-Number(a.price);});
+  if (sort === "name") list.sort(function(a,b){return a.name.localeCompare(b.name,"es");});
+  if (sort === "new") list.sort(function(a,b){return new Date(b.created_at)-new Date(a.created_at);});
+  return list;
+}
+function renderProducts() {
+  const list = filteredProducts();
+  $("#resultCount").textContent = list.length + " producto" + (list.length === 1 ? "" : "s");
+  $("#catalogTitle").textContent = search ? "Resultados de búsqueda" : (activeCategory === "all" ? "Nuestros productos" : (categories.find(function(c){return c.slug === activeCategory;})?.name || "Productos"));
+  if (!list.length) {
+    $("#products").innerHTML = '<div class="empty"><strong>No hay productos en esta sección por ahora.</strong><br>Pronto tendremos nuevos artículos. Escríbenos por WhatsApp para consultar.</div>';
+    return;
+  }
+  $("#products").innerHTML = list.map(function(p) {
+    const img = imageUrl(p.image_url);
+    const cat = categories.find(function(c){return c.slug === p.category;});
+    return '<article class="product"><div class="photo">' +
+      (img ? '<img src="' + esc(img) + '" alt="' + esc(p.name) + '" loading="lazy">' : '<span class="placeholder">' + esc(cat?.icon || "🛍️") + '</span>') +
+      '<span class="badge">POR ENCARGO</span></div><div class="product-info"><div class="category">' + esc(cat?.name || p.category || "Producto") + '</div><h3>' + esc(p.name) + '</h3><div class="desc">' + esc(p.description || "Consulta los detalles por WhatsApp.") + '</div><div class="product-bottom"><span class="price">' + money(p.price) + '</span><button class="add" data-add="' + esc(p.id) + '">＋ Agregar</button></div></div></article>';
+  }).join("");
+}
+function updateCartCount() {
+  $("#cartCount").textContent = cart.reduce(function(s,p){return s+p.quantity;},0);
+}
+function addProduct(id) {
+  const product = products.find(function(p){return p.id === id;});
+  if (!product) return;
+  const existing = cart.find(function(p){return p.id === id;});
+  if (existing) existing.quantity = Math.min(existing.quantity+1,20);
+  else cart.push(Object.assign({},product,{quantity:1}));
+  updateCartCount();
+  notify("Producto agregado a tu pedido.");
+}
+function total() {
+  return cart.reduce(function(s,p){return s+Number(p.price)*p.quantity;},0);
+}
+function renderCart() {
+  const target = $("#cartContents");
+  if (!cart.length) {
+    target.innerHTML = '<div class="empty"><strong>Tu pedido está vacío.</strong><br>Agrega productos del catálogo para continuar.</div>';
+    return;
+  }
+  const lines = cart.map(function(p) {
+    const img = imageUrl(p.image_url);
+    return '<div class="cart-line">' + (img ? '<img src="' + esc(img) + '" alt="">' : '<div class="cart-placeholder">🛍️</div>') +
+      '<div><strong>' + esc(p.name) + '</strong><small>' + money(p.price) + ' c/u</small><small>Subtotal: ' + money(Number(p.price)*p.quantity) + '</small></div>' +
+      '<div class="qty"><div><button data-minus="' + esc(p.id) + '">−</button> <b>' + p.quantity + '</b> <button data-plus="' + esc(p.id) + '">+</button><br><button class="remove" data-remove="' + esc(p.id) + '">Quitar</button></div></div></div>';
+  }).join("");
+  target.innerHTML = '<div>' + lines + '</div><div class="totals"><div class="total-row"><span>Total estimado</span><b>' + money(total()) + '</b></div><div class="total-row deposit"><span>Anticipo requerido (50%)</span><b>' + money(total()*.5) + '</b></div></div>' +
+    '<form id="checkout"><div class="form-grid">' +
+    '<div class="field"><label for="buyerName">Nombre completo *</label><input id="buyerName" name="name" required maxlength="90" autocomplete="name"></div>' +
+    '<div class="field"><label for="buyerPhone">Teléfono / WhatsApp *</label><input id="buyerPhone" name="phone" required maxlength="25" autocomplete="tel"></div>' +
+    '<div class="field"><label for="buyerCity">Ciudad o municipio *</label><input id="buyerCity" name="city" required maxlength="80"></div>' +
+    '<div class="field"><label for="buyerPayment">Forma de pago *</label><select id="buyerPayment" name="payment" required><option value="transferencia">Transferencia</option><option value="efectivo">Efectivo</option></select></div>' +
+    '<div class="field full"><label for="buyerAddress">Dirección o punto de entrega *</label><input id="buyerAddress" name="address" required maxlength="180"></div>' +
+    '<div class="field full"><label for="buyerNotes">Notas (opcional)</label><textarea id="buyerNotes" name="notes" maxlength="400"></textarea></div>' +
+    '<div class="field full"><label><input type="checkbox" required> Acepto que mis datos se utilicen para gestionar este pedido.</label></div></div>' +
+    '<button class="submit" id="submitOrder" type="submit">Enviar solicitud por WhatsApp</button></form>' +
+    '<div class="help">No se realiza ningún cobro en esta página. El pedido se confirma cuando la tienda verifica disponibilidad y el anticipo del 50%.</div>';
+  $("#checkout").addEventListener("submit", submitOrder);
+}
+async function submitOrder(event) {
+  event.preventDefault();
+  if (!cart.length) return;
+  const form = new FormData(event.currentTarget);
+  const customer = {
+    name:String(form.get("name")).trim(), phone:String(form.get("phone")).trim(),
+    city:String(form.get("city")).trim(), address:String(form.get("address")).trim(),
+    payment:String(form.get("payment")), notes:String(form.get("notes") || "").trim()
+  };
+  const items = cart.map(function(p){return {product_id:p.id,quantity:p.quantity};});
+  const button = $("#submitOrder");
+  button.disabled = true; button.textContent = "Registrando solicitud...";
+  const result = await db.rpc("create_public_order_group", {
+    p_items:items, p_customer_name:customer.name, p_customer_phone:customer.phone,
+    p_city:customer.city, p_address:customer.address, p_payment_method:customer.payment,
+    p_notes:customer.notes
+  });
+  if (result.error) {
+    console.error(result.error);
+    notify("No se pudo registrar el pedido. Inténtalo nuevamente.");
+    button.disabled = false; button.textContent = "Enviar solicitud por WhatsApp";
+    return;
+  }
+  const order = Array.isArray(result.data) ? result.data[0] : result.data;
+  if (!order || !order.order_group_id) {
+    notify("No se recibió el número del pedido. Contáctanos por WhatsApp.");
+    button.disabled = false; button.textContent = "Enviar solicitud por WhatsApp";
+    return;
+  }
+  const orderNo = String(order.order_group_id).slice(0,8).toUpperCase();
+  const details = cart.map(function(p){return "• " + p.name + " x" + p.quantity + " | " + money(Number(p.price)*p.quantity);});
+  const message = [
+    "Hola, quiero solicitar un pedido por encargo en Ross Variety.",
+    "Número de solicitud: RV-" + orderNo, "", ...details, "",
+    "Total estimado: " + money(order.total),
+    "Anticipo requerido (50%): " + money(order.deposit),
+    "Forma de pago propuesta: " + (customer.payment === "transferencia" ? "Transferencia" : "Efectivo"),
+    "", "Nombre: " + customer.name, "Teléfono: " + customer.phone,
+    "Ciudad: " + customer.city, "Dirección: " + customer.address,
+    customer.notes ? "Notas: " + customer.notes : "",
+    "Por favor, confirmen disponibilidad, tiempo estimado y datos para pagar."
+  ].filter(Boolean).join("\n");
+  cart = []; updateCartCount(); $("#cartModal").hidden = true;
+  window.location.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(message);
+}
+async function loadStore() {
+  $("#year").textContent = new Date().getFullYear();
+  const [catRes, productRes] = await Promise.all([
+    db.from("categories").select("slug,name,icon,position").eq("active",true).order("position",{ascending:true}),
+    db.from("products").select("id,name,description,category,image_url,price,created_at").eq("active",true).order("created_at",{ascending:false})
+  ]);
+  if (catRes.error) console.error(catRes.error);
+  if (productRes.error) throw productRes.error;
+  categories = catRes.data || [];
+  products = productRes.data || [];
+  renderCategories();
+  renderProducts();
+}
+document.addEventListener("click", function(event) {
+  const add = event.target.closest("[data-add]");
+  if (add) { addProduct(add.dataset.add); return; }
+  const category = event.target.closest("[data-category]");
+  if (category) { activeCategory = category.dataset.category; renderCategories(); renderProducts(); return; }
+  const plus = event.target.closest("[data-plus]");
+  if (plus) { const p=cart.find(function(x){return x.id===plus.dataset.plus;}); if(p)p.quantity=Math.min(20,p.quantity+1); updateCartCount(); renderCart(); return; }
+  const minus = event.target.closest("[data-minus]");
+  if (minus) { const p=cart.find(function(x){return x.id===minus.dataset.minus;}); if(p)p.quantity=Math.max(1,p.quantity-1); updateCartCount(); renderCart(); return; }
+  const remove = event.target.closest("[data-remove]");
+  if (remove) { cart=cart.filter(function(x){return x.id!==remove.dataset.remove;}); updateCartCount(); renderCart(); }
+});
+$("#searchForm").addEventListener("submit", function(e){e.preventDefault();search=$("#searchInput").value.trim().toLowerCase();renderProducts();});
+$("#searchInput").addEventListener("input",function(){search=this.value.trim().toLowerCase();renderProducts();});
+$("#sort").addEventListener("change",renderProducts);
+$("#openCart").addEventListener("click",function(){$("#cartModal").hidden=false;renderCart();});
+$("#closeCart").addEventListener("click",function(){$("#cartModal").hidden=true;});
+$("#cartModal").addEventListener("click",function(e){if(e.target.id==="cartModal")e.currentTarget.hidden=true;});
+loadStore().catch(function(error){
+ console.error(error);
+ $("#products").innerHTML='<div class="empty"><strong>No pudimos cargar el catálogo.</strong><br>Recarga la página o contáctanos por WhatsApp.</div>';
+ $("#resultCount").textContent="No disponible";
+});
+</script>
+</body>
+</html>
