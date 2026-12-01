@@ -164,9 +164,7 @@ function renderCart() {
     '<form id="checkout"><div class="form-grid">' +
     '<div class="field"><label for="buyerName">Nombre completo *</label><input id="buyerName" name="name" required maxlength="90" autocomplete="name"></div>' +
     '<div class="field"><label for="buyerPhone">Teléfono / WhatsApp *</label><input id="buyerPhone" name="phone" required maxlength="25" autocomplete="tel"></div>' +
-    '<div class="field"><label for="buyerCity">Ciudad o municipio *</label><input id="buyerCity" name="city" required maxlength="80"></div>' +
     '<div class="field"><label for="buyerPayment">Forma de pago *</label><select id="buyerPayment" name="payment" required><option value="transferencia">Transferencia</option><option value="efectivo">Efectivo</option></select></div>' +
-    '<div class="field full"><label for="buyerAddress">Dirección o punto de entrega *</label><input id="buyerAddress" name="address" required maxlength="180"></div>' +
     '<div class="field full"><label for="buyerNotes">Notas (opcional)</label><textarea id="buyerNotes" name="notes" maxlength="400"></textarea></div>' +
     '<div class="field full"><label><input type="checkbox" required> Acepto que mis datos se utilicen para gestionar este pedido.</label></div></div>' +
     '<button class="submit" id="submitOrder" type="submit">Enviar solicitud por WhatsApp</button></form>' +
@@ -179,8 +177,7 @@ async function submitOrder(event) {
   const form = new FormData(event.currentTarget);
   const customer = {
     name:String(form.get("name")).trim(), phone:String(form.get("phone")).trim(),
-    city:String(form.get("city")).trim(), address:String(form.get("address")).trim(),
-    payment:String(form.get("payment")), notes:String(form.get("notes") || "").trim()
+    city:"", address:"", payment:String(form.get("payment")), notes:String(form.get("notes") || "").trim()
   };
   const items = cart.map(function(p){return {product_id:p.id,quantity:p.quantity};});
   const button = $("#submitOrder");
@@ -211,7 +208,6 @@ async function submitOrder(event) {
     "Anticipo requerido (50%): " + money(order.deposit),
     "Forma de pago propuesta: " + (customer.payment === "transferencia" ? "Transferencia" : "Efectivo"),
     "", "Nombre: " + customer.name, "Teléfono: " + customer.phone,
-    "Ciudad: " + customer.city, "Dirección: " + customer.address,
     customer.notes ? "Notas: " + customer.notes : "",
     "Por favor, confirmen disponibilidad, tiempo estimado y datos para pagar."
   ].filter(Boolean).join("\n");
